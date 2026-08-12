@@ -4,6 +4,12 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
+// 通过点击按钮，创建不同的图片，展示模板方法模式
+// 不同的图片类，实现了不同的点击行为
+// 模版方法模式 方便扩展创建新的点击行为的图片
+
+// 使用设计模式主要在于判断分析哪些是变化的，哪些是不变的
+
 public class TemplateMethodDemo : MonoBehaviour
 {
     [SerializeField] private Canvas _canvas;
@@ -19,6 +25,7 @@ public class TemplateMethodDemo : MonoBehaviour
             { "CreateLegacyImageRotate45Degree", ClickActionMode.Rotate45Degree },
         };
 
+        // 采用了模板方法模式，点击后执行不同的行为
         Dictionary<string, System.Action> _btnCreateMap = new Dictionary<string, System.Action>()
         {
             { "CreateImageChangeColor", () => CreateImage<TemplateMethodImageChangeColor>() },
