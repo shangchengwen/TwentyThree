@@ -2,11 +2,9 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class TemplateMethodImageRotate45Degree : TemplateMethodImageDrag, IPointerClickHandler
+public class TemplateMethodImageRotate45Degree : TemplateMethodImage
 {
-    public ClickActionMode ClickActionMode;
-
-    public void OnPointerClick(PointerEventData eventData)
+    protected override void OnClickExecute()
     {
         DoRotate45();
     }

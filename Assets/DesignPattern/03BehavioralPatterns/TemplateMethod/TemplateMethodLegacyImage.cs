@@ -27,7 +27,6 @@ public class TemplateMethodLegacyImage : TemplateMethodImageDrag, IPointerClickH
         OnClickExecute();
     }
 
-    // 模板方法：点击后执行，由配置决定行为
     protected virtual void OnClickExecute()
     {
         switch (ClickActionMode)

@@ -2,10 +2,8 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class TemplateMethodImageChangeColor : TemplateMethodImageDrag, IPointerClickHandler
+public class TemplateMethodImageChangeColor : TemplateMethodImage
 {
-    public ClickActionMode ClickActionMode;
-
     private Color[] _colorList = new Color[]
     {
         Color.white, Color.red, Color.green, Color.blue, Color.yellow
@@ -13,9 +11,7 @@ public class TemplateMethodImageChangeColor : TemplateMethodImageDrag, IPointerC
 
     private int _colorIndex = 0;
 
-
-    // 点击事件接口
-    public void OnPointerClick(PointerEventData eventData)
+    protected override void OnClickExecute()
     {
         DoChangeColor();
     }
