@@ -4,5 +4,22 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/DesignPattern/01CreationalPatterns/Singleton/Singleton.scene
+    guid: aa2048f02a5ab4a4aa9ba1395e513690
+  - enabled: 1
+    path: Assets/DesignPattern/03BehavioralPatterns/TemplateMethod/TemplateMethod.scene
+    guid: 36bbf2457efd5cf479b3555922c772f3
+  m_BuildProfiles: []
   m_configObjects: {}
+  m_SlimFeaturesWeixinMiniGame:
+    ACLDecompression: 0
+    AllocateOverhead: 1
+    DecompressASTC: 0
+    DecompressDXT: 0
+    DecompressETC: 1
+    FreeTypeSfntPng: 1
+    LightProbe: 2
+    RootMotion: 0
+    UseStringInternPool: 2
