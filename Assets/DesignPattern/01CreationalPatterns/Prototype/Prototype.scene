@@ -345,6 +345,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 944089a44c9bc91468cca2c82ca79c6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  goblinPrototype: {fileID: 0}
+  legacyGoblin: {fileID: 0}
 --- !u!4 &1446586807
 Transform:
   m_ObjectHideFlags: 0
