@@ -1,0 +1,26 @@
+**单例模式**
+一个类全局只能有一个实例，比如配置管理器、日志工具。
+有懒汉和饿汉两种方式，注意线程安全。
+
+**工厂方法模式**
+定义创建接口，子类决定造什么对象，新增产品不用改老代码。
+
+**抽象工厂模式**
+工厂里生产一整套相关对象，比如同一品牌的手机、耳机、充电器成套创建。
+例如不同风格，一键转换，不同的风格工厂创建出不同风格。
+
+**建造者模式**
+分步构建复杂对象，参数多、配置复杂时用，比如构造复杂订单、复杂实体。
+可以避免参数设置顺序错误，或者只设置部分参数。
+new SkillBuilder().SetName("火球术").SetDamage(100f).SetCooldown(3f).SetRange(20f).Build();
+安卓开发中比较常见
+AlertDialog dialog = new AlertDialog.Builder(context)
+        .setTitle("警告")
+        .setMessage("确定要删除吗？")
+        .setPositiveButton("确定", (d, which) -> { /* 处理确定逻辑 */ })
+        .setNegativeButton("取消", null)
+        .create(); // 最终构建
+
+**原型模式**
+通过复制已有对象来创建新对象，不用重新 new，适合对象创建开销大的场景。
+Unity Object.Instantiate() 底层思想就是原型模式

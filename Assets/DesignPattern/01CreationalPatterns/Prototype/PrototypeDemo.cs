@@ -35,7 +35,7 @@ public class PrototypeDemo : MonoBehaviour
 
     public PrototyLegacyEnemy CloneEnemy(PrototyLegacyEnemy source)
     {
-        GameObject newGO = Instantiate(source.gameObject);
+        GameObject newGO = Instantiate(source.gameObject);   // Object.Instantiate() 底层思想就是原型模式
         PrototyLegacyEnemy newEnemy = newGO.GetComponent<PrototyLegacyEnemy>();
 
         // 手动复制每个字段（非常痛苦）
