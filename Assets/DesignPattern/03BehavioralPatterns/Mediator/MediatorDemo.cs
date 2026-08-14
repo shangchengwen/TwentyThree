@@ -89,6 +89,8 @@ public class MediatorDemo : MonoBehaviour
 
         // 中介者中包含了处理逻辑 这一点区别于观察者模式中的通知机制
 
+        // 如果没有中介者，所有飞机都需要直接通信，每个飞机都要持有其他飞机的引用
+
         // 创建塔台（中介者）
         IAirTrafficControl tower = new AirTrafficControl();
         
