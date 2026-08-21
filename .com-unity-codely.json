@@ -1,10 +1,10 @@
 {
-  "unity_port": 53025,
-  "stream_port": 53654,
+  "unity_port": 51923,
+  "stream_port": 51987,
   "created_date": "2026-08-12T02:44:06.731Z",
   "project_path": "D:/Project/Unity/TwentyThree/Assets",
   "reloading": false,
   "reason": "ready",
-  "seq": 138962,
-  "last_heartbeat": "2026-08-19T03:11:04.633Z"
+  "seq": 5279,
+  "last_heartbeat": "2026-08-21T03:25:32.275Z"
 }
